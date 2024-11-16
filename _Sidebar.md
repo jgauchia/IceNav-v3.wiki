@@ -1,2 +1,2 @@
 ### CLI
-* User settings
+* [User settings](User-Settings)

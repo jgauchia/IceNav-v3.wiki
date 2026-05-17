@@ -1,4 +1,6 @@
-Thank you for visiting! This documentation is currently **under construction** as we work to bring you a comprehensive guide for the project.
+# 🛠️ User Manual
+
+Thank you for visiting! This documentation is currently ****under construction**** as we work to bring you a comprehensive guide for the project.
 
 We are busy writing installation steps, configuration guides, and usage examples to help you get started as smoothly as possible.
 

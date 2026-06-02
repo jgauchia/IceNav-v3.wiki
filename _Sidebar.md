@@ -8,7 +8,6 @@
   - [Waypoint Navigation](Waypoint-Navigation)
   - [Satellite Info](Satellite-Info)
   - [NMEA Debug](NMEA-Debug)
-
 - [Menu & Options](Menu-and-Options)
 - [Navigation & Map](Navigation-and-Map)
 

@@ -3,6 +3,7 @@
 **User Guide**
 - [Getting Started](User-Getting-Started)
 - [Main Screen](User-Main-Screen)
+  - [Compass](User-Compass)
   - [Map](User-Map)
   - [Waypoint Navigation](User-Waypoint-Navigation)
   - [Satellite Info](User-Satellite-Info)

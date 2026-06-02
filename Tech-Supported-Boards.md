@@ -48,11 +48,3 @@ Pinouts are defined per board in `include/hal.hpp`; build flags live in `platfor
 ## IMU axis configuration
 
 For tilt-compensated heading (`-DMPU6050` / `-DIMU_MPU9250`), the mounting orientation is set with sign flags (`-DIMU_ACCEL_X_SIGN`, `_Y_SIGN`, `_Z_SIGN`, each `1` or `-1`). If tilting causes the heading to drift, invert the affected axis. Set them in the board JSON `extra_flags` or in `platformio.ini`.
-
-## T-Deck gallery
-
-<p align="center">
-<img src="images/tdeck/main.png" width="240">
-<img src="images/tdeck/map.png" width="240">
-<img src="images/tdeck/satellites03.png" width="240">
-</p>

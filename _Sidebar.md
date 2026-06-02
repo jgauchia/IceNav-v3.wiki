@@ -7,13 +7,17 @@
   - [Waypoint Navigation](User-Waypoint-Navigation)
   - [Satellite Info](User-Satellite-Info)
   - [NMEA Debug](User-NMEA-Debug)
+
+<!--
 - [Navigation & Map](User-Navigation-and-Map)
 - [Waypoints](User-Waypoints)
 - [Tracks & Routes](User-Tracks-and-Routes)
 - [Settings](User-Settings)
 - [Calibration](User-Calibration)
 - [Satellites & Sensors](User-Satellites-and-Sensors)
+-->
 
+<!--
 **Technical**
 - [Architecture](Tech-Architecture)
 - [Supported Boards](Tech-Supported-Boards)
@@ -22,3 +26,4 @@
 - [CLI](Tech-CLI)
 - [Web File Server](Tech-Web-File-Server)
 - [Map Generation](Tech-Map-Generation)
+-->

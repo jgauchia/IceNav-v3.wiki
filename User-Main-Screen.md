@@ -42,3 +42,14 @@ Calculated sunrise and sunset times for the current position and date.
 <p align="center"><img src="images/widget_menu.png"></p>
 
 Tap the grid icon in the bottom-right corner to open the main menu, giving access to [Settings](User-Settings), map screens and other options.
+
+---
+
+## Other screens
+
+Swipe left or right to navigate between screens:
+
+**Compass** → [Map](User-Map) → [Waypoint Navigation](User-Waypoint-Navigation) ¹ → [Satellite Info](User-Satellites-and-Sensors) → [NMEA Debug](User-NMEA-Debug) ²
+
+> ¹ Only available when a waypoint is loaded.  
+> ² Only available when NMEA Debug is enabled in Settings.

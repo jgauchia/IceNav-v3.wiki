@@ -1,38 +1,44 @@
 # Main Screen
 
-The main screen is the navigation view: a map centered on your position, surrounded by status indicators and a notification bar.
+The main screen is the compass view, showing heading, speed, altitude and solar data at a glance.
 
-<p align="center"><img src="images/navscreen.png" width="300"></p>
+<p align="center"><img src="images/compass.png" width="300"></p>
 
-## Map area
+## Status bar
 
-The central area shows the map. Depending on your configuration it can be:
+<p align="center"><img src="images/widget_statusbar.png" width="300"></p>
 
-- **Rendered map** — pre-rendered PNG tiles.
-- **Vector map** — proprietary `.nav` tiles drawn on the device, with optional **3D view**.
+The top bar displays at a glance: current time, WiFi connectivity, temperature, battery level, GPS fix indicator with satellite count, map mode (2D/3D) and charging state.
+
+## Location / Compass
+
+<p align="center"><img src="images/widget_compass.png" width="240"></p>
+
+A circular compass rose with cardinal points (N, S, E, W). The red arrow indicates your current heading. The numeric value in the centre shows the heading in degrees. Above the compass, a pin icon shows the current address or nearest place name along with the cardinal direction relative to your position.
+
+## Altitude
+
+<p align="center"><img src="images/widget_altitude.png"></p>
+
+Displays the current GPS altitude above sea level in metres.
+
+## Speed
+
+<p align="center"><img src="images/widget_speed.png"></p>
+
+Shows the current ground speed in Km/h derived from GPS data.
+
+## Sunrise and sunset
 
 <p align="center">
-<img src="images/rendermap.png" width="240">
-<img src="images/vectormap.png" width="240">
+<img src="images/widget_sunrise.png">
+<img src="images/widget_sunset.png">
 </p>
 
-A position arrow marks your current location and heading. See [Navigation & Map](User-Navigation-and-Map) for panning, zoom and 3D mode.
+Calculated sunrise and sunset times for the current position and date.
 
-## On-map indicators
+## Menu
 
-Several optional overlays can be shown on top of the map (toggled in [Settings → Map](User-Settings)):
+<p align="center"><img src="images/widget_menu.png"></p>
 
-- **Speed** — current speed indicator.
-- **Map scale** — distance scale of the current zoom level.
-- **Compass** — heading indicator; the map can optionally rotate with it.
-- **Climb analyzer** — elevation profile shown while following a track.
-
-<p align="center"><img src="images/mapnav.png" width="300"></p>
-
-## Notification bar
-
-The top bar shows system status: GPS fix, number of satellites, battery level, WiFi state, time, and temperature (if a barometric sensor is present).
-
-## Toolbar
-
-On-screen buttons provide quick access to zoom, the [Settings](User-Settings) menu and other actions. Layout and available buttons may vary slightly per board/screen size.
+Tap the grid icon in the bottom-right corner to open the main menu, giving access to [Settings](User-Settings), map screens and other options.

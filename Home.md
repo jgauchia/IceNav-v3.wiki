@@ -16,7 +16,11 @@ This wiki is organized into two sections:
 | Page | Contents |
 |------|----------|
 | [Getting Started](User-Getting-Started) | Power-on, satellite search, first run |
-| [Main Screen](User-Main-Screen) | Map, indicators, notification bar |
+| [Main Screen](User-Main-Screen) | Compass, widgets, swipe navigation |
+| [Map](User-Map) | Map view, pan, zoom, 3D mode, follow GPS |
+| [Waypoint Navigation](User-Waypoint-Navigation) | Navigate to a loaded waypoint |
+| [Satellite Info](User-Satellite-Info) | Sky plot, SNR bars, DOP values |
+| [NMEA Debug](User-NMEA-Debug) | Raw NMEA sentences from the GPS module |
 | [Navigation & Map](User-Navigation-and-Map) | Pan, zoom, 3D mode, follow GPS |
 | [Waypoints](User-Waypoints) | Create, list, edit and navigate to waypoints |
 | [Tracks & Routes](User-Tracks-and-Routes) | Load GPX, route navigation, climb analyzer |

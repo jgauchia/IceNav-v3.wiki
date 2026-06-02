@@ -1,5 +1,3 @@
-# Getting Started
-
 This page covers the first power-on and how IceNav acquires a GPS fix.
 
 ## Powering on
@@ -22,14 +20,14 @@ Tips for a faster first fix:
 - Stay still until the first fix is obtained.
 - A backup of the last known time is restored from the RTC, which can speed up subsequent fixes.
 
-Once a fix is acquired, the device automatically switches to the [Main Screen](User-Main-Screen).
+Once a fix is acquired, the device automatically switches to the [Main Screen](Main-Screen).
 
 ## What you need
 
-- A compatible **ESP32-S3 board** with touchscreen — see [Supported Boards](Tech-Supported-Boards).
-- A **microSD card** containing the map data — see [SD Card Structure](Tech-SD-Card-Structure).
+- A compatible **ESP32-S3 board** with touchscreen — see [Supported Boards](Supported-Boards).
+- A **microSD card** containing the map data — see [SD Card Structure](SD-Card-Structure).
 - A **GPS module** connected over UART (some boards integrate it).
 
 ## First-time configuration
 
-Most options can be configured from the on-screen [Settings](User-Settings) menu. Advanced defaults (default position, battery thresholds, timezone, GPS pins, etc.) can also be set through the [CLI](Tech-CLI), which is handy for a one-time setup without navigating menus.
+Most options can be configured from the on-screen [Settings](Settings) menu. Advanced defaults (default position, battery thresholds, timezone, GPS pins, etc.) can also be set through the [CLI](CLI), which is handy for a one-time setup without navigating menus.

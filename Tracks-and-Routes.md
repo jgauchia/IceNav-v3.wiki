@@ -1,5 +1,3 @@
-# Tracks & Routes
-
 IceNav can follow a **GPX track** loaded from the SD card, or a **route calculated on the device** with the A\* router. While following, it shows turn information and an optional elevation (climb) profile.
 
 ## Loading a GPX track
@@ -20,7 +18,7 @@ IceNav can compute a route from your position to a destination using an on-devic
 | **Bike** | Cycle-friendly ways | 25 km/h |
 | **Walk** | Pedestrian | 5 km/h |
 
-The profile is selected in [Settings → Device](User-Settings) (*route profile*). It maps to `ROUTE/CAR`, `ROUTE/BIKE` or `ROUTE/WALK` on the SD card — see [SD Card Structure](Tech-SD-Card-Structure).
+The profile is selected in [Settings → Device](Settings) (*route profile*). It maps to `ROUTE/CAR`, `ROUTE/BIKE` or `ROUTE/WALK` on the SD card — see [SD Card Structure](SD-Card-Structure).
 
 If you leave the route, IceNav can recalculate automatically.
 
@@ -36,8 +34,8 @@ When following a track, the **climb analyzer** can display an elevation profile 
 
 <p align="center"><img src="images/climb.png" width="300"></p>
 
-Enable it in [Settings → Map → Climb Analyzer](User-Settings).
+Enable it in [Settings → Map → Climb Analyzer](Settings).
 
 ## Simulation mode
 
-A navigation **simulation** mode can replay a loaded track as if you were moving along it — useful for testing routes indoors. It is enabled via the [CLI](Tech-CLI) preference `simNav`.
+A navigation **simulation** mode can replay a loaded track as if you were moving along it — useful for testing routes indoors. It is enabled via the [CLI](CLI) preference `simNav`.

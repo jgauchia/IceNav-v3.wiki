@@ -1,8 +1,6 @@
-# Map
-
 The map screen is the second tile, reached by swiping left from the Main Screen.
 
-IceNav supports two map types, selectable from [Settings](User-Settings):
+IceNav supports two map types, selectable from [Settings](Settings):
 
 | Type | Preview | Description |
 |------|---------|-------------|
@@ -15,7 +13,7 @@ IceNav supports two map types, selectable from [Settings](User-Settings):
 |--------|-------------|
 | ![Zoom level](images/map_zoom_level.png) | Current zoom level. Double-tap the map to show the toolbar and use the zoom buttons. |
 | ![Zoom buttons](images/map_zoom_buttons.png) | **+** / **−** buttons to zoom in and out one level at a time. Appear when the toolbar is active. |
-| ![North arrow](images/map_north_arrow.png) | Compass rose indicating north. Rotates with the GPS heading or the digital compass bearing, depending on the rotation mode selected in [Settings](User-Settings). |
+| ![North arrow](images/map_north_arrow.png) | Compass rose indicating north. Rotates with the GPS heading or the digital compass bearing, depending on the rotation mode selected in [Settings](Settings). |
 | ![Speed](images/map_speed.png) | Current ground speed in Km/h from GPS. |
 | ![Scale bar](images/map_scale_bar.png) | Distance scale bar for the current zoom level. |
 | ![Menu](images/map_menu_btn.png) | Opens the main menu. |

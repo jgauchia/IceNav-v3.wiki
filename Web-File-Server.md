@@ -1,12 +1,10 @@
-# Web File Server
-
 IceNav includes a small **web file server** to manage the files on the SD card over WiFi from any browser — convenient for uploading GPX tracks or inspecting map folders without removing the card.
 
 <p align="center"><img src="images/webfile.png" width="400"></p>
 
 ## Requirements
 
-- An active **WiFi** connection (configure it via the [CLI](Tech-CLI) with `nmcli`).
+- An active **WiFi** connection (configure it via the [CLI](CLI) with `nmcli`).
 - The server starts automatically if automatic network connection is enabled, or can be toggled with the `webfile` CLI command.
 
 ## Access

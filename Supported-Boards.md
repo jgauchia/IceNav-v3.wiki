@@ -1,5 +1,3 @@
-# Supported Boards
-
 IceNav targets **ESP32-S3** boards with at least a **320×480** touchscreen. Any such board can in principle be supported.
 
 ## Boards

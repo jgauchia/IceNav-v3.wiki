@@ -1,5 +1,3 @@
-# Project Architecture
-
 High-level overview of how the IceNav firmware is structured.
 
 ## Platform
@@ -59,4 +57,4 @@ Shared data is protected with mutexes (GPS, sensor, map, route) and LVGL subject
 
 ## Data formats
 
-The on-SD binary formats (NAV tiles, NPK2 packs, ROUTE graph) are shared with the **Tile-Generator** tool — see [SD Card Structure](Tech-SD-Card-Structure) and [Map Generation](Tech-Map-Generation).
+The on-SD binary formats (NAV tiles, NPK2 packs, ROUTE graph) are shared with the **Tile-Generator** tool — see [SD Card Structure](SD-Card-Structure) and [Map Generation](Map-Generation).

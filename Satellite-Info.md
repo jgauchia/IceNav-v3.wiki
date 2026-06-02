@@ -1,5 +1,3 @@
-# Satellite Info
-
 The satellite screen shows the constellation currently in view: a sky plot (azimuth/elevation) and signal strength (SNR) bars per satellite, along with fix quality values (DOP).
 
 <p align="center"><img src="images/satelliteinfo.png" width="300"></p>

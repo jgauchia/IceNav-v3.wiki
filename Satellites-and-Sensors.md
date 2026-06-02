@@ -1,5 +1,3 @@
-# Satellites & Sensors
-
 IceNav can show detailed GNSS information and the state of the onboard sensors.
 
 ## Satellite info
@@ -16,7 +14,7 @@ The satellite screen shows the constellation currently in view: a sky plot (azim
 
 ## Compass
 
-If a magnetometer is present, the compass screen shows the current heading. Accuracy depends on calibration — see [Calibration](User-Calibration).
+If a magnetometer is present, the compass screen shows the current heading. Accuracy depends on calibration — see [Calibration](Calibration).
 
 <p align="center"><img src="images/compass.png" width="300"></p>
 
@@ -30,10 +28,10 @@ The sensor info screen reports readings from the optional onboard sensors:
 - **IMU** (e.g. accelerometer/gyro) — motion data used for features such as auto-pause/orientation.
 - **Battery** — voltage and charge level.
 
-> Available sensors depend on the board and what is populated — see [Supported Boards](Tech-Supported-Boards). A temperature **offset** can be set via the [CLI](Tech-CLI) (`tempOffs`).
+> Available sensors depend on the board and what is populated — see [Supported Boards](Supported-Boards). A temperature **offset** can be set via the [CLI](CLI) (`tempOffs`).
 
 ## NMEA debug
 
-For diagnostics, a **NMEA debug** tile can display the raw sentences coming from the GPS module. Enable it in [Settings → Device](User-Settings) (or the `nmeaDbgTile` preference).
+For diagnostics, a **NMEA debug** tile can display the raw sentences coming from the GPS module. Enable it in [Settings → Device](Settings) (or the `nmeaDbgTile` preference).
 
 <p align="center"><img src="images/nmeadebug.png" width="300"></p>

@@ -1,5 +1,3 @@
-# Waypoint Navigation
-
 The waypoint navigation screen is shown as a swipe tile when a waypoint is loaded. It guides you toward the target with real-time distance and bearing updates.
 
 <p align="center"><img src="images/navscreen.png" width="300"></p>

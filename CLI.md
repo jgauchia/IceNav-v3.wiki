@@ -1,5 +1,3 @@
-# CLI
-
 IceNav has a basic command-line interface accessible over **Serial** and, optionally, over **Telnet** (port 11000) if enabled. Type `help` to list commands.
 
 <p align="center"><img src="images/cli.png" width="400"></p>
@@ -58,4 +56,4 @@ kset defTZ Europe/Madrid
 
 ## WiFi setup
 
-Use `nmcli` to manage WiFi connections (needed for the [Web File Server](Tech-Web-File-Server) and time sync). Type `nmcli help` for the available subcommands.
+Use `nmcli` to manage WiFi connections (needed for the [Web File Server](Web-File-Server) and time sync). Type `nmcli help` for the available subcommands.

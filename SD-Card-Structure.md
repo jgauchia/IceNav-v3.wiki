@@ -1,5 +1,3 @@
-# SD Card Structure
-
 IceNav reads all map and route data from a microSD card. There are three independent data sets: **rendered tiles**, **vector maps**, and **routing graphs**.
 
 ## Rendered map tiles (PNG)
@@ -24,7 +22,7 @@ Proprietary vector tiles produced by the **nav_generator** tool ([jgauchia/Tile-
    └── 🗺️ Z<zoom>.nav        (NPK2 pack: header + Hilbert index + tile data)
 ```
 
-Vector maps are smaller and render with styling/labels on the device, and support the 3D view. See [Map Generation](Tech-Map-Generation).
+Vector maps are smaller and render with styling/labels on the device, and support the 3D view. See [Map Generation](Map-Generation).
 
 ## Routing graphs (A\*)
 
@@ -40,11 +38,11 @@ Routing graphs produced by the **route_generator** tool, one per profile:
           └── 🔀 ROUTE.bin
 ```
 
-The active profile is chosen in [Settings → Device](User-Settings); see [Tracks & Routes](User-Tracks-and-Routes).
+The active profile is chosen in [Settings → Device](Settings); see [Tracks & Routes](Tracks-and-Routes).
 
 ## Other folders
 
-- **GPX tracks** — `.gpx` files used by [Tracks & Routes](User-Tracks-and-Routes).
+- **GPX tracks** — `.gpx` files used by [Tracks & Routes](Tracks-and-Routes).
 - Waypoints are stored on the SD card as well.
 
 ## Mass-copying tiles

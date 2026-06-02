@@ -11,6 +11,6 @@ This wiki is organized into two sections:
 
 ---
 
-> **Note**: the screenshots in this wiki come from the project itself. Some features depend on the board and installed sensors (compass, IMU, barometer) — see [Supported Boards](Tech-Supported-Boards).
+> **Note**: the screenshots in this wiki come from the project itself. Some features depend on the board and installed sensors (compass, IMU, barometer) — see [Supported Boards](Supported-Boards).
 
 <p align="center"><img src="https://img.shields.io/badge/status-work%20in%20progress-orange" alt="Work in Progress"></p>

@@ -13,11 +13,11 @@
 | Tipo de cambio | ¿Actualizar wiki? | Página(s) afectada(s) |
 |----------------|:-----------------:|------------------------|
 | Fix de bug, refactor interno, optimización de rendimiento | ❌ No | — |
-| Nueva pantalla / nueva opción de Settings | ✅ Sí | `User-Settings`, `User-Main-Screen`, la guía relevante |
-| Nuevo comando CLI o nueva preferencia (`kset`) | ✅ Sí | `Tech-CLI` |
-| Nueva placa / sensor / build flag | ✅ Sí | `Tech-Supported-Boards` |
-| Cambio de formato SD o nueva carpeta de datos | ✅ Sí | `Tech-SD-Card-Structure`, `Tech-Map-Generation` |
-| Cambio de arquitectura (p. ej. una FASE del roadmap) | ✅ Sí | `Tech-Architecture` |
+| Nueva pantalla / nueva opción de Settings | ✅ Sí | `Settings`, `Main-Screen`, la guía relevante |
+| Nuevo comando CLI o nueva preferencia (`kset`) | ✅ Sí | `CLI` |
+| Nueva placa / sensor / build flag | ✅ Sí | `Supported-Boards` |
+| Cambio de formato SD o nueva carpeta de datos | ✅ Sí | `SD-Card-Structure`, `Map-Generation` |
+| Cambio de arquitectura (p. ej. una FASE del roadmap) | ✅ Sí | `Architecture` |
 | UI visible cambiada (captura obsoleta) | ✅ Sí | la página con esa imagen (**captura la haces tú**) |
 
 ## Principios
@@ -33,7 +33,7 @@
 
 > Úsalo cuando **sabes qué cambiaste** (añadiste una pantalla, una opción, un comando, una placa…). Es lo barato y preciso.
 >
-> ▸ **Sonnet · medium** — tarea acotada: leer la novedad + editar 1-2 páginas. (Sube a **Opus · high** solo si el cambio es **arquitectónico** y hay que repensar `Tech-Architecture`.)
+> ▸ **Sonnet · medium** — tarea acotada: leer la novedad + editar 1-2 páginas. (Sube a **Opus · high** solo si el cambio es **arquitectónico** y hay que repensar `Architecture`.)
 
 ```
 Actualiza la wiki de IceNav en WIKI/ por este cambio: <DESCRIBE QUÉ AÑADISTE/CAMBIASTE, p.ej. "nueva opción 'Night mode' en Map Settings" o "nuevo comando CLI 'gpxlist'">.
@@ -72,7 +72,7 @@ Trabaja así:
 | Situación | Modelo | Esfuerzo |
 |-----------|--------|----------|
 | Actualización dirigida (sabes qué cambió) | **Sonnet** | medium |
-| Cambio arquitectónico que afecta `Tech-Architecture` | **Opus** | high |
+| Cambio arquitectónico que afecta `Architecture` | **Opus** | high |
 | Auditoría completa de la wiki | **Sonnet** | high |
 
 ## Tras actualizar: publicar

@@ -1,6 +1,4 @@
-# Calibration
-
-Two calibrations are available from the [Settings](User-Settings) menu: touchscreen and compass.
+Two calibrations are available from the [Settings](Settings) menu: touchscreen and compass.
 
 ## Touchscreen calibration
 
@@ -24,6 +22,6 @@ Steps:
 
 ### Magnetic declination
 
-For true-north accuracy you can set the **declination angle** for your region via the [CLI](Tech-CLI) preference `defDecAng`. A **Kalman filter** smooths the heading and can be tuned (`kalmanFil`, `kalmanQ`, `kalmanR`).
+For true-north accuracy you can set the **declination angle** for your region via the [CLI](CLI) preference `defDecAng`. A **Kalman filter** smooths the heading and can be tuned (`kalmanFil`, `kalmanQ`, `kalmanR`).
 
-The calibrated heading is used by the compass indicator and, if enabled, to rotate the map — see [Navigation & Map](User-Navigation-and-Map#map-rotation).
+The calibrated heading is used by the compass indicator and, if enabled, to rotate the map — see [Navigation & Map](Navigation-and-Map#map-rotation).

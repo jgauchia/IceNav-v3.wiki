@@ -1,5 +1,3 @@
-# Waypoints
-
 Waypoints are saved points of interest you can navigate to. They are stored on the SD card and can be created, listed, edited and deleted on the device.
 
 ## Adding a waypoint
@@ -29,6 +27,6 @@ When you start navigation to a waypoint:
 
 - The waypoint marker is drawn on the map.
 - Bearing and distance to the target are computed from your current position.
-- If a vector map and 3D mode are enabled, the [3D navigation view](User-Navigation-and-Map#3d-navigation-view) is used.
+- If a vector map and 3D mode are enabled, the [3D navigation view](Navigation-and-Map#3d-navigation-view) is used.
 
-> For turn-by-turn following of a path (instead of a single target point), load a **track or route** — see [Tracks & Routes](User-Tracks-and-Routes).
+> For turn-by-turn following of a path (instead of a single target point), load a **track or route** — see [Tracks & Routes](Tracks-and-Routes).

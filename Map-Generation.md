@@ -1,8 +1,6 @@
-# Map Generation
-
 Vector maps and routing graphs for IceNav are produced by the **Tile-Generator** toolset: [jgauchia/Tile-Generator](https://github.com/jgauchia/Tile-Generator). It converts OpenStreetMap **PBF** extracts into the binary formats IceNav reads from the SD card.
 
-> Rendered PNG tiles are produced differently (e.g. with Maperitive) — see [SD Card Structure](Tech-SD-Card-Structure).
+> Rendered PNG tiles are produced differently (e.g. with Maperitive) — see [SD Card Structure](SD-Card-Structure).
 
 ## Outputs
 
@@ -52,6 +50,6 @@ This produces `ROUTE/CAR/ROUTE.bin`, `ROUTE/BIKE/ROUTE.bin` and `ROUTE/WALK/ROUT
 
 ## Copy to SD
 
-Place the outputs into the SD folder structure from [SD Card Structure](Tech-SD-Card-Structure). For huge rendered-tile sets, use the mass-copy script described there.
+Place the outputs into the SD folder structure from [SD Card Structure](SD-Card-Structure). For huge rendered-tile sets, use the mass-copy script described there.
 
 > The binary formats are shared between this tool and the firmware. Keep both in sync when the format changes (the project keeps a single format contract for this reason).

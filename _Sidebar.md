@@ -1,30 +1,32 @@
 **[🏠 Home](Home)**
 
 **User Guide**
-- [Getting Started](User-Getting-Started)
-- [Main Screen](User-Main-Screen)
-  - [Compass](User-Compass)
-  - [Map](User-Map)
-  - [Waypoint Navigation](User-Waypoint-Navigation)
-  - [Satellite Info](User-Satellite-Info)
-  - [NMEA Debug](User-NMEA-Debug)
+- [Getting Started](Getting-Started)
+- [Main Screen](Main-Screen)
+  - [Compass](Compass)
+  - [Map](Map)
+  - [Waypoint Navigation](Waypoint-Navigation)
+  - [Satellite Info](Satellite-Info)
+  - [NMEA Debug](NMEA-Debug)
+
+- [Menu & Options](Menu-and-Options)
+- [Navigation & Map](Navigation-and-Map)
 
 <!--
-- [Navigation & Map](User-Navigation-and-Map)
-- [Waypoints](User-Waypoints)
-- [Tracks & Routes](User-Tracks-and-Routes)
-- [Settings](User-Settings)
-- [Calibration](User-Calibration)
-- [Satellites & Sensors](User-Satellites-and-Sensors)
+- [Waypoints](Waypoints)
+- [Tracks & Routes](Tracks-and-Routes)
+- [Settings](Settings)
+- [Calibration](Calibration)
+- [Satellites & Sensors](Satellites-and-Sensors)
 -->
 
 <!--
 **Technical**
-- [Architecture](Tech-Architecture)
-- [Supported Boards](Tech-Supported-Boards)
-- [SD Card Structure](Tech-SD-Card-Structure)
-- [Build & Install](Tech-Build-and-Install)
-- [CLI](Tech-CLI)
-- [Web File Server](Tech-Web-File-Server)
-- [Map Generation](Tech-Map-Generation)
+- [Architecture](Architecture)
+- [Supported Boards](Supported-Boards)
+- [SD Card Structure](SD-Card-Structure)
+- [Build & Install](Build-and-Install)
+- [CLI](CLI)
+- [Web File Server](Web-File-Server)
+- [Map Generation](Map-Generation)
 -->

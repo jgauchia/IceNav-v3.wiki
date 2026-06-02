@@ -1,5 +1,3 @@
-# Build & Install
-
 IceNav is built with **PlatformIO**. Install [PlatformIO](http://platformio.org/) (CLI or the VS Code extension) and [git](http://git-scm.com/) first.
 
 ## Clone
@@ -17,7 +15,7 @@ For the **ICENAV** board (default environment):
 pio run --target upload
 ```
 
-For any other board, select its environment (see [Supported Boards](Tech-Supported-Boards)):
+For any other board, select its environment (see [Supported Boards](Supported-Boards)):
 
 ```bash
 pio run -e <environment> --target upload
@@ -54,10 +52,10 @@ pio run --target upload
 
 ## Firmware upgrade from SD card
 
-The firmware can also be updated from the SD card via the on-device [Settings → Device → Firmware Upgrade](User-Settings). See the project PR for detailed instructions.
+The firmware can also be updated from the SD card via the on-device [Settings → Device → Firmware Upgrade](Settings). See the project PR for detailed instructions.
 
 <p align="center"><img src="images/options.png" width="300"></p>
 
 ## Build flags reference
 
-Display, touch, sensors, power saving, shared SPI and IMU axis orientation are all selected via build flags in `platformio.ini` (or the board JSON). See [Supported Boards](Tech-Supported-Boards) for the full list.
+Display, touch, sensors, power saving, shared SPI and IMU axis orientation are all selected via build flags in `platformio.ini` (or the board JSON). See [Supported Boards](Supported-Boards) for the full list.

@@ -3,6 +3,10 @@
 **User Guide**
 - [Getting Started](User-Getting-Started)
 - [Main Screen](User-Main-Screen)
+  - [Map](User-Map)
+  - [Waypoint Navigation](User-Waypoint-Navigation)
+  - [Satellite Info](User-Satellite-Info)
+  - [NMEA Debug](User-NMEA-Debug)
 - [Navigation & Map](User-Navigation-and-Map)
 - [Waypoints](User-Waypoints)
 - [Tracks & Routes](User-Tracks-and-Routes)

@@ -14,6 +14,8 @@ If no valid GPS fix is available yet, IceNav shows the **satellite search** scre
 
 <p align="center"><img src="images/searchsat.jpg" width="300"></p>
 
+While waiting for a GPS fix, you can use the icons in the bottom-right corner: tap ![Settings](images/icon_settings.png) to open the settings menu, or ![Skip](images/icon_skip.png) to go directly to satellite info screen without waiting for a fix.
+
 Tips for a faster first fix:
 
 - Use the device **outdoors** with a clear view of the sky.
